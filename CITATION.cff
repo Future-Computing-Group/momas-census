@@ -7,6 +7,14 @@ authors:
     affiliation: "University of Oulu"
     orcid: "https://orcid.org/0000-0001-9475-4839"
 version: 1.0.0
+doi: 10.5281/zenodo.24758430
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24758430
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24758431
+    description: "Version 1.0.0"
 license: MIT
 type: software
 abstract: "Data, codebooks and code for the census of accepted AI papers and the coded sample of agent deployments in the Perspective 'Multi-owner multi-agent systems: from better agents to the rules between them'. Regenerates the Supplementary Information numbers and Fig. 2 from the coded labels."

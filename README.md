@@ -45,4 +45,4 @@ In order, as in Supplementary Note 4 (each script's docstring gives its inputs, 
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data, coded labels, codebooks and documentation (everything under `data/`, `coding/`, `docs/`, `si/`, `fig/` and the `codebook*.md` files): Creative Commons Attribution 4.0 International (CC BY 4.0, `LICENSE-data`). Paper titles and abstracts remain their authors' and publishers' and are included for research use as published metadata. To cite, see `CITATION.cff`.
+Code: MIT (`LICENSE`). Data, coded labels, codebooks and documentation (everything under `data/`, `coding/`, `docs/`, `si/`, `fig/` and the `codebook*.md` files): Creative Commons Attribution 4.0 International (CC BY 4.0, `LICENSE-data`). Paper titles and abstracts remain their authors' and publishers' and are included for research use as published metadata. Archived on Zenodo: version 1.0.0, doi:10.5281/zenodo.24758431 (all versions: doi:10.5281/zenodo.24758430). To cite, see `CITATION.cff`.
