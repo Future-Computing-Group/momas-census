@@ -1,0 +1,12 @@
+{
+  "fields": {
+    "policy_setters": {
+      "coders": "one",
+      "mine": "several",
+      "verdict": "coders"
+    }
+  },
+  "id": "x02884",
+  "note": null,
+  "phase": "validation"
+}

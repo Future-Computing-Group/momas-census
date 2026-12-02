@@ -514,3 +514,7 @@ ap_ = json.load(open("data/estimates-tipping-author-policy2.json"))
 (OUT / "author-draw.tex").write_text(si_ext.author_draw(json.load(open("data/xfam/focus-check-20-draw.json"))))  # the 20-paper check set as drawn
 (OUT / "author-kappa-short.tex").write_text(f"$\\kappa = {au['screen-owners']['kappa']:.2f}$ with the screening model and $\\kappa = {au['confirmer-owners']['kappa']:.2f}$ with the confirming model (on the {au['confirmer-owners']['n']} papers it coded)")
 print("wrote tipping fragments")
+
+# the author's blind POLICY_SETTERS and PRINCIPALS check (policy_check.py); writes nothing until the author's codes exist
+import policy_check
+policy_check.write(OUT)
