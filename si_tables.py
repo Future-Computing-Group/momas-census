@@ -210,7 +210,7 @@ for key, g_key in (("focus", "focus_derived"), ("owners", "owners_derived")):
     a_ = [fl["adjudication"].get(i, {}).get("fields", {}).get(key, {}).get("mine", fl["validation"][i][key]) for i in fids]
     b_ = [str(full[xs[i]][g_key]) for i in fids]
     took = sum(fl["adjudication"].get(i, {}).get("fields", {}).get(key, {}).get("verdict") == "coders" for i in fids)
-    cells.append(f"{key.upper()} {sum(x == y for x, y in zip(a_, b_))} of {len(fids)} ($\\kappa = {kappa(a_, b_):.2f}$; the screen's code accepted in {took} of the {sum(x != y for x, y in zip(a_, b_))} disagreements)")
+    cells.append(f"{key.upper()} {sum(x == y for x, y in zip(a_, b_))} of {len(fids)} ($\\kappa = {kappa(a_, b_):.2f}$; the first stage's code accepted in {took} of the {sum(x != y for x, y in zip(a_, b_))} disagreements)")
 assert len(fids) == 20 and set(fids) == set(fl["validation"]), "focus check set and labels differ"
 (OUT / "focus-check.tex").write_text("; ".join(cells))
 # the same blind codes against the confirming coder, whose codes enter the estimates, on the papers it coded

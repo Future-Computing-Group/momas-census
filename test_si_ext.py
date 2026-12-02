@@ -89,7 +89,7 @@ def test_rough_part_words_a_part_of_a_whole():
 def test_author_draw_counts_the_first_stage_owners_code_at_the_draw():
     from si_ext import author_draw
     recs = [{"id": "q1", "owners": "several"}, {"id": "q2", "owners": "one"}, {"id": "q3", "owners": "several"}, {"id": "q4", "owners": "na"}]
-    assert author_draw(recs) == "2 drawn at random among the papers it then coded several owners and 2 from the rest"
+    assert author_draw(recs) == "2 drawn at random among the papers the first stage then coded several owners and 2 from the rest"
 
 
 def test_author_draw_record_is_the_check_set_as_drawn():

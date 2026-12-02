@@ -117,7 +117,7 @@ def author_draw(recs):
     """The author's check set as drawn: how many it took among the papers the first stage then coded several owners, and from the rest
     (data/xfam/focus-check-20-draw.json: the ids with the first stage's OWNERS code at the draw, codebook v3.2)."""
     k = sum(r["owners"] == "several" for r in recs)
-    return f"{k} drawn at random among the papers it then coded several owners and {len(recs) - k} from the rest"
+    return f"{k} drawn at random among the papers the first stage then coded several owners and {len(recs) - k} from the rest"
 
 
 def showcase_max(items):

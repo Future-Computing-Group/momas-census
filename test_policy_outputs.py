@@ -535,5 +535,5 @@ def test_typed_census_numbers_have_fragments(frags):
     assert read("n-iclr.tex") == f"{tw['policy2-ext']['all-iclr-2025']['n']:,}" == "3,708"
     assert read("n-deploy-pages.tex") == "156" and read("n-author-check.tex") == "20"
     assert read("dup-aamas.tex") == read("dup-ec.tex") == "70"
-    assert read("author-draw.tex") == "13 drawn at random among the papers it then coded several owners and 7 from the rest"
+    assert read("author-draw.tex") == "13 drawn at random among the papers the first stage then coded several owners and 7 from the rest"
     assert read("deploy-showcase-max.tex") == "71"
